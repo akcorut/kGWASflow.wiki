@@ -6,3 +6,4 @@
 * [Installing kGWASflow](https://github.com/akcorut/kGWASflow/wiki/Installing-kGWASflow)
 * [kGWASflow Configuration](https://github.com/akcorut/kGWASflow/wiki/kGWASflow-Configuration)
   * [config.yaml](https://github.com/akcorut/kGWASflow/wiki/config.yaml)
+  * [https://github.com/akcorut/kGWASflow/wiki/samples.tsv](samples.tsv)
