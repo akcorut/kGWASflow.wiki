@@ -2,7 +2,7 @@
 
 To configure kGWASflow, you need to edit `config/config.yaml` file based on your needs. The explanation for each parameter is provided in the `config.yaml` file. 
 
-### Required Parameters!!
+### Required Parameters
 
 Below parameters has to be defined in order to run this workflow:
 
