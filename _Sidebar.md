@@ -3,3 +3,4 @@
 <p>
 
 * [kGWASflow Wiki Home](github.com/akcorut/kGWASflow/wiki)
+* [Installing kGWASflow](https://github.com/akcorut/kGWASflow/wiki/Installing-kGWASflow)
