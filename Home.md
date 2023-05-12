@@ -12,7 +12,7 @@ kGWASflow increases the accessibility of k-mers based GWAS for users while also 
 - k-mers-based GWAS
 - Post-GWAS Analyses
 
-<h3 align="center">kGWASflow Workflow Overview</h3>
+<h3 align="center">Workflow Overview</h3>
 
 ![My project-1-3](https://user-images.githubusercontent.com/42179487/198741149-406abb40-5d1c-4ed0-9a2f-1c6fd9ebed3c.png)
 
