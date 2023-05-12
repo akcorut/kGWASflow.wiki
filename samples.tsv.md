@@ -1,4 +1,4 @@
-## Sample Sheet: samples.tsv
+## Sample Sheet: **`samples.tsv`**
 
 Add samples information to `config/samples.tsv`. For each sample, you need to specify the sample name under the `sample_name` column and the corresponding library name under the `library_name` column.
 
