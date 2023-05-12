@@ -33,7 +33,7 @@ If you use kGWASflow in your research, please cite using the DOI: [10.5281/zenod
 ***
 
 
-### Developer information
+### Developer Information
 
 kGWASflow was developed by [Adnan Kivanc Corut ](https://www.github.com/akcorut).
 
