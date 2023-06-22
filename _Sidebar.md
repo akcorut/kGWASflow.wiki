@@ -8,5 +8,5 @@
   * [config.yaml](https://github.com/akcorut/kGWASflow/wiki/config.yaml)
   * [samples.tsv](https://github.com/akcorut/kGWASflow/wiki/samples.tsv)
   * [phenos.tsv](https://github.com/akcorut/kGWASflow/wiki/phenos.tsv)
-* Running kGWASflow
+* [Running kGWASflow](https://github.com/akcorut/kGWASflow/wiki/Running-kGWASflow)
 * Testing kGWASflow
